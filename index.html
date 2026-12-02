@@ -84,12 +84,26 @@
     </symbol>
   </svg>
 
-  <header class="site-header">
-    <nav class="nav" aria-label="Main">
-      <a href="#top" class="nav__mark" aria-label="Pedro Lima Beauty – back to top"><img src="images/pl-mark.png" width="148" height="200" alt="PL"></a>
+  <!-- Fixed hero + menu -->
+  <header class="site-header" id="top">
+    <div class="masthead">
+      <a class="masthead__brand" href="#" aria-label="Pedro Lima Beauty – back to top">
+        <img class="masthead__logo" src="images/pl-logo.png" width="578" height="673" alt="Pedro Lima Beauty PL monogram with golden leaf sprig">
+        <span class="masthead__text">
+          <span class="masthead__name">Pedro Lima Beauty</span>
+          <span class="masthead__tagline">Beauty Artist – Hair &amp; Makeup Studio</span>
+          <span class="masthead__location">Sunset Blvd, West Hollywood</span>
+        </span>
+      </a>
+      <div class="masthead__actions">
+        <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+        <a class="btn btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
+      </div>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
+    </div>
+    <nav class="nav" aria-label="Main">
       <div class="nav__menu" id="nav-menu">
         <ul class="nav__links">
           <li><a href="#about">About</a></li>
@@ -97,27 +111,9 @@
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="nav__actions">
-          <a class="btn btn--small btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
-          <a class="btn btn--small" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
-        </div>
       </div>
     </nav>
   </header>
-
-  <!-- 1. Hero -->
-  <div class="hero" id="top">
-    <img class="hero__logo" src="images/pl-logo.png" width="578" height="673" alt="Pedro Lima Beauty PL monogram with golden leaf sprig">
-    <div class="hero__text">
-      <h1>PEDRO LIMA <span>BEAUTY</span></h1>
-      <p class="tagline">Beauty Artist</p>
-      <p class="location">Hair &amp; Makeup Studio · Sunset Blvd, West Hollywood</p>
-      <div class="btn-group">
-        <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
-        <a class="btn btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
-      </div>
-    </div>
-  </div>
 
   <main>
     <!-- 2. About -->
@@ -129,7 +125,7 @@
       </div>
       <div class="about__inner">
         <div class="about__highlights">
-          <div class="stat"><span class="stat__num">12+</span><span class="stat__label">Years of experience</span></div>
+          <p class="stat__text">Professionals with over 12 years of experience</p>
           <ul class="red-carpet" aria-label="Red carpet experience">
             <li>Oscars</li>
             <li>Grammys</li>
@@ -185,17 +181,6 @@
         <span class="rating__score">5.0</span>
         <span class="rating__count">85+ Reviews on Google</span>
       </div>
-      <figure class="featured-review">
-        <span class="featured-review__label">Featured Review</span>
-        <span class="stars stars--lg" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span>
-        <blockquote>
-          <p>“This gem of a salon did not disappoint. The entire experience felt so personalized, like my stylist Saritta was creating a work of art. She totally understood the look that I was going for which completely put me at ease. I was able to relax and enjoy the process. My hair cut turned out beautiful, better than I ever expected. I was going for stylish and effortless and this is exactly what I left Pedro Lima Hair Salon with. Thank You!”</p>
-        </blockquote>
-        <figcaption>
-          <span class="featured-review__name">— Jamie L.</span>
-          <span class="featured-review__caption">Styled by Saritta, Pedro Lima Beauty team</span>
-        </figcaption>
-      </figure>
       <div class="reviews__grid">
         <article class="review">
           <header class="review__head">
@@ -203,6 +188,13 @@
             <div><h3>Anna H.</h3><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span></div>
           </header>
           <p>An amazing salon thank you so much. We needed the red carpet hair do and being a sporty sneakers kind of a gal I had no clue! Put myself in Pedros hands and he turned out a miracle!! We had so much fun as well. Thank you 🫶</p>
+        </article>
+        <article class="review">
+          <header class="review__head">
+            <span class="review__avatar" aria-hidden="true">J</span>
+            <div><h3>Jamie L.</h3><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span></div>
+          </header>
+          <p>This gem of a salon did not disappoint. The entire experience felt so personalized, like my stylist Saritta was creating a work of art. She totally understood the look that I was going for which completely put me at ease. I was able to relax and enjoy the process. My hair cut turned out beautiful, better than I ever expected. I was going for stylish and effortless and this is exactly what I left Pedro Lima Hair Salon with. Thank You!</p>
         </article>
         <article class="review">
           <header class="review__head">
@@ -271,13 +263,25 @@
   </main>
 
   <footer>
-    <div class="mark">PL</div>
-    <p>Pedro Lima Beauty · Beauty Artist</p>
+    <img class="footer__mark" src="images/pl-mark.png" width="148" height="200" alt="PL">
+    <p class="footer__name">Pedro Lima Beauty</p>
+    <p class="footer__tag">Beauty Artist</p>
+    <img class="footer__leaves" src="images/leaf-divider.png" width="640" height="141" alt="">
     <small>© <span id="year">2026</span> Pedro Lima Beauty · West Hollywood, CA</small>
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   <script>
+    // Keep the content offset equal to the fixed header's real height
+    (function () {
+      var header = document.querySelector('.site-header');
+      function sync() { document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px'); }
+      sync();
+      window.addEventListener('resize', sync);
+      window.addEventListener('load', sync);
+      if (window.ResizeObserver) new ResizeObserver(sync).observe(header);
+    })();
+
     // Mobile menu
     (function () {
       var toggle = document.querySelector('.nav__toggle');
