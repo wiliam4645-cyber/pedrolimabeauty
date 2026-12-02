@@ -36,6 +36,14 @@
     "sameAs": ["https://www.instagram.com/pedrolimabeauty/"]
   }
   </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16802995507"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-16802995507');
+  </script>
 </head>
 <body>
 
@@ -273,5 +281,17 @@
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    // Google Ads conversion on any booking click (does not block or delay navigation)
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a');
+      if (!link) return;
+      var href = link.getAttribute('href') || '';
+      var isBooking = href.indexOf('book.squareup.com') !== -1 || /book now/i.test(link.textContent);
+      if (isBooking && typeof gtag === 'function') {
+        gtag('event', 'conversion', {'send_to': 'AW-16802995507/LsH0CNy-r8MdELO6pcw-'});
+      }
+    });
+  </script>
 </body>
 </html>
