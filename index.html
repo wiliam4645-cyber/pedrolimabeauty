@@ -84,28 +84,40 @@
     </symbol>
   </svg>
 
-  <nav class="nav" aria-label="Main">
-    <a href="#top" class="nav__mark" aria-label="Pedro Lima Beauty – home">PL</a>
-    <ul class="nav__links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#makeup">Makeup</a></li>
-      <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="btn btn--small" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
-  </nav>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="nav__mark" aria-label="Pedro Lima Beauty – back to top"><img src="images/pl-mark.png" width="148" height="200" alt="PL"></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--small btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
+          <a class="btn btn--small" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+        </div>
+      </div>
+    </nav>
+  </header>
 
   <!-- 1. Hero -->
-  <header class="hero" id="top">
+  <div class="hero" id="top">
     <img class="hero__logo" src="images/pl-logo.png" width="578" height="673" alt="Pedro Lima Beauty PL monogram with golden leaf sprig">
     <div class="hero__text">
       <h1>PEDRO LIMA <span>BEAUTY</span></h1>
       <p class="tagline">Beauty Artist</p>
       <p class="location">Hair &amp; Makeup Studio · Sunset Blvd, West Hollywood</p>
-      <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+      <div class="btn-group">
+        <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+        <a class="btn btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
+      </div>
     </div>
-  </header>
+  </div>
 
   <main>
     <!-- 2. About -->
@@ -153,32 +165,11 @@
         <div class="service"><h3>Roots Touch-Up</h3><span class="price">$120</span><span class="duration">2 hr</span></div>
       </div>
       <div class="services__cta">
-        <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+        <div class="btn-group btn-group--center">
+          <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+          <a class="btn btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
+        </div>
         <p class="services__note">Prices starting “from” may vary with hair length, density and desired result.</p>
-      </div>
-    </section>
-
-    <!-- 4. Makeup feature -->
-    <section class="makeup" id="makeup">
-      <div class="makeup__inner">
-        <div>
-          <span class="eyebrow">Beyond Hair</span>
-          <h2>Red-carpet makeup, made for you.</h2>
-          <p>Our team is as passionate about makeup as it is about hair. The same red-carpet skill trusted at the Oscars, Grammys and Emmys goes into every face — luminous, skin-first and built to last from the first photo to the last dance.</p>
-          <p>Pair makeup with a blowout or updo for a complete, camera-ready look in a single appointment.</p>
-          <ul class="makeup__list">
-            <li>Event &amp; Red Carpet Glam <span>from $150</span></li>
-            <li>Bridal &amp; Special Occasions <span>from $150</span></li>
-            <li>Photo &amp; Editorial <span>from $150</span></li>
-            <li>Hair + Makeup Pairing <span>by request</span></li>
-          </ul>
-          <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Makeup</a>
-        </div>
-        <div class="makeup__art" aria-hidden="true">
-          <span class="big">Glam</span>
-          <span class="caption">Hair · Makeup · Artistry</span>
-          <svg class="sprig" viewBox="-20 -10 440 110"><use href="#sprig"/></svg>
-        </div>
       </div>
     </section>
 
@@ -190,10 +181,21 @@
         <div class="divider" aria-hidden="true"><svg viewBox="0 0 40 18"><use href="#sprig-mini"/></svg></div>
       </div>
       <div class="rating">
-        <span class="rating__score">5.0</span>
         <span class="stars stars--lg" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span>
-        <span class="rating__count">85 reviews on Google</span>
+        <span class="rating__score">5.0</span>
+        <span class="rating__count">85+ Reviews on Google</span>
       </div>
+      <figure class="featured-review">
+        <span class="featured-review__label">Featured Review</span>
+        <span class="stars stars--lg" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span>
+        <blockquote>
+          <p>“This gem of a salon did not disappoint. The entire experience felt so personalized, like my stylist Saritta was creating a work of art. She totally understood the look that I was going for which completely put me at ease. I was able to relax and enjoy the process. My hair cut turned out beautiful, better than I ever expected. I was going for stylish and effortless and this is exactly what I left Pedro Lima Hair Salon with. Thank You!”</p>
+        </blockquote>
+        <figcaption>
+          <span class="featured-review__name">— Jamie L.</span>
+          <span class="featured-review__caption">Styled by Saritta, Pedro Lima Beauty team</span>
+        </figcaption>
+      </figure>
       <div class="reviews__grid">
         <article class="review">
           <header class="review__head">
@@ -201,13 +203,6 @@
             <div><h3>Anna H.</h3><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span></div>
           </header>
           <p>An amazing salon thank you so much. We needed the red carpet hair do and being a sporty sneakers kind of a gal I had no clue! Put myself in Pedros hands and he turned out a miracle!! We had so much fun as well. Thank you 🫶</p>
-        </article>
-        <article class="review">
-          <header class="review__head">
-            <span class="review__avatar" aria-hidden="true">J</span>
-            <div><h3>Jamie L.</h3><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></span></div>
-          </header>
-          <p>This gem of a salon did not disappoint. The entire experience felt so personalized, like my stylist Saritta was creating a work of art. She totally understood the look that I was going for which completely put me at ease. I was able to relax and enjoy the process. My hair cut turned out beautiful, better than I ever expected. I was going for stylish and effortless and this is exactly what I left Pedro Lima Hair Salon with. Thank You!</p>
         </article>
         <article class="review">
           <header class="review__head">
@@ -263,8 +258,9 @@
               <a href="https://maps.app.goo.gl/TE7EbWtR63jRBt6C6" target="_blank" rel="noopener">8616 Sunset Blvd<br>West Hollywood, CA 90069</a>
             </address>
           </div>
-          <div>
+          <div class="btn-group">
             <a class="btn" href="https://book.squareup.com/appointments/ygxrspc17lhel6/location/LVADQ15ANTESZ/services" target="_blank" rel="noopener">Book Now</a>
+            <a class="btn btn--outline" href="sms:+13237145314?&amp;body=Hi%20Pedro!%20I'd%20like%20to%20book%20an%20appointment.">Text to Book</a>
           </div>
         </div>
         <div class="map">
@@ -282,12 +278,59 @@
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   <script>
-    // Google Ads conversion on any booking click (does not block or delay navigation)
+    // Mobile menu
+    (function () {
+      var toggle = document.querySelector('.nav__toggle');
+      var menu = document.getElementById('nav-menu');
+      function setOpen(open) {
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        document.body.classList.toggle('menu-open', open);
+      }
+      toggle.addEventListener('click', function () {
+        setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) setOpen(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setOpen(false);
+      });
+    })();
+
+    // Campaign tracking: keep gclid / UTM params for the session and pass them to Square
+    (function () {
+      var KEYS = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign'];
+      var KEY = 'plb_campaign';
+      var saved = {};
+      try { saved = JSON.parse(sessionStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+      var params = new URLSearchParams(window.location.search);
+      var found = false;
+      KEYS.forEach(function (k) {
+        var v = params.get(k);
+        if (v) { saved[k] = v; found = true; }
+      });
+      if (found) {
+        try { sessionStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      }
+      if (!Object.keys(saved).length) return;
+      document.querySelectorAll('a[href*="book.squareup.com"]').forEach(function (link) {
+        try {
+          var url = new URL(link.href);
+          KEYS.forEach(function (k) { if (saved[k]) url.searchParams.set(k, saved[k]); });
+          link.href = url.toString();
+        } catch (e) {}
+      });
+    })();
+
+    // Google Ads conversion on any booking click: Square links, "Book Now" and "Text to Book" (never blocks navigation)
     document.addEventListener('click', function (e) {
       var link = e.target.closest && e.target.closest('a');
       if (!link) return;
       var href = link.getAttribute('href') || '';
-      var isBooking = href.indexOf('book.squareup.com') !== -1 || /book now/i.test(link.textContent);
+      var isBooking = href.indexOf('book.squareup.com') !== -1 ||
+                      href.indexOf('sms:') === 0 ||
+                      /book now|text to book/i.test(link.textContent);
       if (isBooking && typeof gtag === 'function') {
         gtag('event', 'conversion', {'send_to': 'AW-16802995507/LsH0CNy-r8MdELO6pcw-'});
       }
