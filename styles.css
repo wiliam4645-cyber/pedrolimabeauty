@@ -237,6 +237,9 @@ section { padding: 110px 6vw; }
   font-style: normal; font-size: 1.05rem; text-decoration: none; line-height: 1.6;
 }
 .contact__item a:hover { color: var(--copper); }
+.hours { font-size: 1.05rem; line-height: 1.6; max-width: 320px; }
+.hours div { display: flex; justify-content: space-between; gap: 24px; }
+.hours dd { white-space: nowrap; }
 .contact__item svg { display: inline-block; width: 16px; height: 16px; vertical-align: -2px; margin-right: 10px; }
 .map {
   min-height: 380px; border: 1px solid rgba(20, 20, 20, 0.1);
